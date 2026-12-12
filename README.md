@@ -30,4 +30,5 @@ and infrastructure. That includes mission-critical and 24/7 environments.
 ## Contact
 
 If you are scaling a cloud platform or moving AI from prototype to production,
-message me on [LinkedIn](https://linkedin.com/in/dstanek).
+message me on [LinkedIn](https://linkedin.com/in/dstanek). You can read more
+about my work at [dstanek.com](https://dstanek.com).
